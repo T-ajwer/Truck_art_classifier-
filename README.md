@@ -301,8 +301,8 @@ Rather than only showcasing perfect results, I believe in documenting the learni
 
 **Tajwer**  
 GitHub: [@T-ajwer](https://github.com/T-ajwer)  
-LinkedIn: [Your LinkedIn]  
-Portfolio: [Your Portfolio Site]
+LinkedIn: linkedin.com/in/tajwer-fatima-71822130b  
+Email: tajwerfatima78@gmail.com
 
 ---
 
